@@ -1,4 +1,4 @@
-# Spelling Bee
+# Language Trainer
 
 A free and open-source spelling practice application written in Python.
 
@@ -8,6 +8,7 @@ A free and open-source spelling practice application written in Python.
 * Clean graphical user interface
 * Progress tracking
 * Cross-platform support (Windows and Linux)
+* Supports sentences not just words
 
 ## License
 
